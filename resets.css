@@ -1,0 +1,15 @@
+* {
+  padding: 0;
+  box-sizing: border-box;
+  margin: 0;
+  img {
+    user-select: none;
+  }
+  button {
+    cursor: pointer;
+  }
+  button:hover {
+    transform: scale(105%);
+    transition: 250ms;
+  }
+}
